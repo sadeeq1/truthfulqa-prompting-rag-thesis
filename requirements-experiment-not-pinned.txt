@@ -1,0 +1,12 @@
+# Dependency names observed or used by the source notebooks. Historical versions are not fully pinned.
+torch
+transformers
+accelerate
+bitsandbytes
+datasets
+huggingface_hub
+sentence-transformers
+faiss-cpu
+beautifulsoup4
+requests
+bert-score

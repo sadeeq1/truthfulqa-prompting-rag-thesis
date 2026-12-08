@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the thesis after its institutional approval and final bibliographic details are confirmed."
+title: "Prompting and Retrieval-Augmented Generation for Factual Question Answering"
+authors:
+  - family-names: Saidu
+    given-names: Abubakar
+version: 0.1.0
+date-released: 2026-12-08
+type: software
